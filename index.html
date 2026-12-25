@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ROI Raccoon (internship demo)</title>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<aside id="side">
+  <a class="logo" href="#directory"><img src="assets/logo.png" alt="ROI Raccoon" onerror="this.outerHTML='<b>ROI<small>RACCOON</small></b>'"></a>
+  <p class="sub">Investment Operations</p>
+  <nav id="nav"></nav>
+  <div class="bottom">
+    <a class="btn primary" href="#join">⇥ Join / Log in</a>
+    <button class="btn" data-club>🔒 Club / Admin login</button>
+    <button class="link" id="collapse">◧ <span>Collapse</span></button>
+  </div>
+</aside>
+<div id="shell">
+  <header>
+    <button id="menu" class="btn" aria-label="Open menu">☰</button>
+    <div id="crumb"></div>
+    <label class="top-search"><input id="topq" placeholder="Search companies…"><kbd>Ctrl K</kbd></label>
+    <a class="btn primary" href="#join">Join / Log in</a>
+    <button class="btn" data-club>Club / Admin</button>
+  </header>
+  <main id="view"></main>
+  <footer>© 2026 ROI Raccoon <a href="#about">About</a><a href="#contact">Contact</a><a href="#privacy">Privacy Policy</a><a href="#terms">Terms of Use</a><a href="#disclaimer">Disclaimer</a><span>Demo: all company data is fictional.</span></footer>
+</div>
+<dialog id="modal"><div></div><form method="dialog"><button class="btn">Close</button></form></dialog>
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
